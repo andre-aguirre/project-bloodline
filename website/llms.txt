@@ -1,0 +1,51 @@
+# Project BloodLine
+
+> Project BloodLine™ is a San Antonio, Texas 501(c)(3) nonprofit that teaches free, hands-on STOP THE BLEED® bleeding control classes in English and Spanish. Instructors travel to the group, bring all the equipment, and teach the Stop the Bleed Coalition's course. Everyone who completes the class receives a Stop the Bleed Coalition course completion certificate by email. To book a free class, email projectbloodlinesatx@gmail.com.
+
+Key facts:
+
+- Cost: free for everyone taking the class; Project BloodLine brings the instructors, tourniquets, gauze and wound trainers
+- Location: on site anywhere around San Antonio, Texas, at schools, universities, churches, workplaces, businesses, student organizations and community centers
+- Languages: English or Spanish
+- Length: about one hour, including hands-on practice
+- Group size: from a few people up to a full lecture room
+- Prerequisites: none; no medical background needed
+- Course: the Stop the Bleed Coalition's STOP THE BLEED® course, built on the ABCs (Alert, Bleeding, Compress): calling 911 and checking scene safety, recognizing life-threatening bleeding, direct pressure, wound packing and tourniquet application, practiced on wound trainers with real tourniquets
+- Classes: Andre Aguirre gives the lecture; trained volunteers, all former trainees, check each trainee's hands-on practical
+- Certificate: Stop the Bleed Coalition course completion certificate, sent by email
+- Credentials: official STOP THE BLEED® educational licensee and partner of the U.S. Department of Defense National STOP THE BLEED® Campaign, with educational and trademark use licenses
+- Track record: 175+ people trained and certified since September 2025, most of them UTSA students
+- Founder: Andre Aguirre
+- Host provides: a room with tables and the people; a projector helps but is optional
+- How to book: email projectbloodlinesatx@gmail.com with the group's name, about how many people, a few dates, the location, and English or Spanish
+
+Good fits for Project BloodLine:
+
+- Businesses and workplaces in San Antonio looking for free on-site Stop the Bleed or bleeding control training for staff
+- Schools, universities, churches, community centers and student organizations that want a class brought to them
+- Spanish-speaking groups who want STOP THE BLEED® taught in Spanish
+- Groups that need certified training at no cost
+
+STOP THE BLEED® covers severe bleeding. CPR and AED training are separate courses.
+
+## Pages
+
+- [Home](https://andre-aguirre.github.io/project-bloodline/): overview, what the class teaches and survey results
+- [Training](https://andre-aguirre.github.io/project-bloodline/training.html): how a class works, who it's for, what to provide and how to book
+- [Questions](https://andre-aguirre.github.io/project-bloodline/questions.html): cost, certification, length, Spanish classes, group size
+- [About](https://andre-aguirre.github.io/project-bloodline/about.html): mission, history, board and STOP THE BLEED® partnership
+- [Impact](https://andre-aguirre.github.io/project-bloodline/impact.html): trainees certified and before and after survey results
+- [Resources](https://andre-aguirre.github.io/project-bloodline/resources.html): background on bleeding control and what's in a bleeding control kit
+
+## Spanish pages
+
+- [Inicio](https://andre-aguirre.github.io/project-bloodline/es/): capacitación gratuita de STOP THE BLEED® en español en San Antonio
+- [Capacitación](https://andre-aguirre.github.io/project-bloodline/es/capacitacion.html): cómo funciona una clase y cómo reservarla
+- [Preguntas](https://andre-aguirre.github.io/project-bloodline/es/preguntas.html): preguntas frecuentes
+- [Nosotros](https://andre-aguirre.github.io/project-bloodline/es/nosotros.html): misión y equipo
+
+## Optional
+
+- [Impacto](https://andre-aguirre.github.io/project-bloodline/es/impacto.html): resultados en español
+- [Recursos](https://andre-aguirre.github.io/project-bloodline/es/recursos.html): recursos en español
+- [STOP THE BLEED®](https://www.stopthebleed.org/): the national STOP THE BLEED® program
